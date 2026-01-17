@@ -1,0 +1,10 @@
+.carousel-scope .carousel,
+.carousel-scope .carousel-inner,
+.carousel-scope .carousel-item {
+  height: 400px;
+}
+
+.carousel-scope img {
+  height: 100%;
+  object-fit: cover;
+}
